@@ -137,7 +137,7 @@ code{background:var(--soft);padding:1px 6px;border-radius:6px;font-size:13px}
       var b = document.createElement('button'); b.type = 'button'; b.className = 'sec mini'; b.textContent = 'Copiar';
       b.addEventListener('click', function () { navigator.clipboard.writeText(r.url).then(function () { b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar'; }, 1500); }); });
       tdA.appendChild(b);
-      var msg = 'Hola ' + r.nombre + ', con mucha alegría queremos invitarte a nuestra boda. Aquí está tu invitación: ' + r.url;
+      var msg = 'Hola ' + r.nombre + ', Con la bendición de Dios y de nuestros padres, tenemos el gusto de invitarte a celebrar nuestro matrimonio el 26 de junio de 2027. Encuentra todos los detalles aquí: ' + r.url;
       var a = document.createElement('a'); a.className = 'btn mini'; a.target = '_blank'; a.rel = 'noopener'; a.style.marginLeft = '6px';
       a.style.minHeight = '36px'; a.style.padding = '0 12px'; a.style.fontSize = '13px';
       a.textContent = 'WhatsApp';
